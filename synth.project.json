@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "melopsittacus-undulatus",
+  "domain": "biosphere",
+  "work_packet": "TW-19",
+  "entity_iri": "https://ecopunk.org/entity/taxa/melopsittacus-undulatus",
+  "entry_source": "source/melopsittacus-undulatus.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

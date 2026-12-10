@@ -1,0 +1,30 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix twin: <https://ecopunk.org/ontology/twin#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/melopsittacus-undulatus> a eco:PsittacineSpecimen ;
+    dct:title "Melopsittacus undulatus (Budgerigar)" ;
+    dwc:scientificName "Melopsittacus undulatus" ;
+    dwc:vernacularName "Budgerigar" ;
+    dwc:order "Psittaciformes" ;
+    dwc:family "Psittacidae" ;
+    eco:bodyPlan "psittacine" ;
+    eco:bodyLengthM "0.18"^^xsd:decimal ;
+    eco:wingspanM "0.3"^^xsd:decimal ;
+    eco:adultMassKg "0.03"^^xsd:decimal ;
+    eco:groundContact "zygodactyl_toe_y_0" ;
+    eco:nonViolent true ;
+    eco:crestStyle "cap" ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/melopsittacus-undulatus#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/melopsittacus-undulatus#socket_beak> ;
+    twin:hasFamilyManifest <https://ecopunk.org/entity/taxa/melopsittacus-undulatus#twin-family> .
+
+<https://ecopunk.org/entity/taxa/melopsittacus-undulatus#twin-family> a twin:TwinFamilyManifest ;
+    twin:primaryPhenotype "wild_adult" ;
+    twin:dimorphic false ;
+    twin:sexMorph <https://ecopunk.org/entity/taxa/melopsittacus-undulatus#sex-male> , <https://ecopunk.org/entity/taxa/melopsittacus-undulatus#sex-female> .
+
+<https://ecopunk.org/entity/taxa/melopsittacus-undulatus#sex-male> a twin:SexMorph ; twin:sex "male" ; twin:note "Wild type: yellow head, black scalloped wings and crown bars, blue cheek spots, green body, blue tail." .
+<https://ecopunk.org/entity/taxa/melopsittacus-undulatus#sex-female> a twin:SexMorph ; twin:sex "female" ; twin:note "Same wild pattern; the cere is brown rather than blue." .
