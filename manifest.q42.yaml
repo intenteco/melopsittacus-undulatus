@@ -35,3 +35,13 @@ twin_family_manifest:
       note: "Wild type: yellow head, black scalloped wings and crown bars, blue cheek spots, green body, blue tail."
     - id: "female"
       note: "Same wild pattern; the cere is brown rather than blue."
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:8fe5e35b36e814bfec1819e27eae4caa195c33034950e1125c13bb5e57f14a61"
+  pre_upgrade_sha256: "8fe5e35b36e814bfec1819e27eae4caa195c33034950e1125c13bb5e57f14a61"
