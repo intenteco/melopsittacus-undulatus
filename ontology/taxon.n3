@@ -1,10 +1,10 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix eco: <https://ns.civics.au/ecopunk/ontology/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
-@prefix twin: <https://ecopunk.org/ontology/twin#> .
+@prefix twin: <https://ns.civics.au/ecopunk/ontology/twin#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ecopunk.org/entity/taxa/melopsittacus-undulatus> a eco:PsittacineSpecimen ;
+<https://ns.civics.au/ecopunk/entity/taxa/melopsittacus-undulatus> a eco:PsittacineSpecimen ;
     dct:title "Melopsittacus undulatus (Budgerigar)" ;
     dwc:scientificName "Melopsittacus undulatus" ;
     dwc:vernacularName "Budgerigar" ;
@@ -17,14 +17,14 @@
     eco:groundContact "zygodactyl_toe_y_0" ;
     eco:nonViolent true ;
     eco:crestStyle "cap" ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/melopsittacus-undulatus#socket_perch> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/melopsittacus-undulatus#socket_beak> ;
-    twin:hasFamilyManifest <https://ecopunk.org/entity/taxa/melopsittacus-undulatus#twin-family> .
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/melopsittacus-undulatus#socket_perch> ;
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/melopsittacus-undulatus#socket_beak> ;
+    twin:hasFamilyManifest <https://ns.civics.au/ecopunk/entity/taxa/melopsittacus-undulatus#twin-family> .
 
-<https://ecopunk.org/entity/taxa/melopsittacus-undulatus#twin-family> a twin:TwinFamilyManifest ;
+<https://ns.civics.au/ecopunk/entity/taxa/melopsittacus-undulatus#twin-family> a twin:TwinFamilyManifest ;
     twin:primaryPhenotype "wild_adult" ;
     twin:dimorphic false ;
-    twin:sexMorph <https://ecopunk.org/entity/taxa/melopsittacus-undulatus#sex-male> , <https://ecopunk.org/entity/taxa/melopsittacus-undulatus#sex-female> .
+    twin:sexMorph <https://ns.civics.au/ecopunk/entity/taxa/melopsittacus-undulatus#sex-male> , <https://ns.civics.au/ecopunk/entity/taxa/melopsittacus-undulatus#sex-female> .
 
-<https://ecopunk.org/entity/taxa/melopsittacus-undulatus#sex-male> a twin:SexMorph ; twin:sex "male" ; twin:note "Wild type: yellow head, black scalloped wings and crown bars, blue cheek spots, green body, blue tail." .
-<https://ecopunk.org/entity/taxa/melopsittacus-undulatus#sex-female> a twin:SexMorph ; twin:sex "female" ; twin:note "Same wild pattern; the cere is brown rather than blue." .
+<https://ns.civics.au/ecopunk/entity/taxa/melopsittacus-undulatus#sex-male> a twin:SexMorph ; twin:sex "male" ; twin:note "Wild type: yellow head, black scalloped wings and crown bars, blue cheek spots, green body, blue tail." .
+<https://ns.civics.au/ecopunk/entity/taxa/melopsittacus-undulatus#sex-female> a twin:SexMorph ; twin:sex "female" ; twin:note "Same wild pattern; the cere is brown rather than blue." .

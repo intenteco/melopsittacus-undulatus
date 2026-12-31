@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/melopsittacus-undulatus"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/melopsittacus-undulatus"
 "@type": "HypermediaAssetManifest"
 name: "melopsittacus-undulatus"
 slug: "melopsittacus-undulatus"
@@ -45,3 +45,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:8fe5e35b36e814bfec1819e27eae4caa195c33034950e1125c13bb5e57f14a61"
   pre_upgrade_sha256: "8fe5e35b36e814bfec1819e27eae4caa195c33034950e1125c13bb5e57f14a61"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0159, 0.0, -0.1082]
+  aabb_max_m: [0.0159, 0.1025, 0.0787]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"
