@@ -19,7 +19,7 @@
       0.05127499997615814,
       -0.014755003154277802
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 16,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 15024,
     "vertex_count": 7594,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 228672,
-    "path": "\\/?/<workspace>/eco-intent/melopsittacus-undulatus/dist/melopsittacus-undulatus.10d",
-    "sha256": "8f3d2e563af510b400b7b29459baeddd00730b53ded9664b0e7ea6058d7e872e"
+    "bytes": 2172800,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\melopsittacus-undulatus\\cubic_exhibit\\export\\melopsittacus-undulatus-pbr.10d",
+    "sha256": "1f596fb106f6a16ae79f1441ffbf6f4481661a182d47b17bcdf9652c33c41027"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 127790,
+      "bytes": 4775241,
       "camera_distance_applied": 0.3040802478790283,
       "camera_distance_requested": 0.3040802478790283,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "f7383fffea055c040f50324a3633f9c67a08f079e774b1540b1b74c451ba052e",
+      "sha256": "327bbecda7547450a29b3d5f89fe9fdc01ecb3a5720625e26ddaff75e29bf01b",
       "width": 2048
     },
     {
-      "bytes": 142526,
+      "bytes": 4759070,
       "camera_distance_applied": 0.3040802478790283,
       "camera_distance_requested": 0.3040802478790283,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "e18a14f2579d387b07b62b05c37b6ef892bc6cc6eb109779a4a392f1c6fdf01e",
+      "sha256": "0555d26e6825badc9095ffa01dbd910a8e1e094b34d59e54a54599581346e90d",
       "width": 2048
     },
     {
-      "bytes": 130447,
+      "bytes": 4735848,
       "camera_distance_applied": 0.3040802478790283,
       "camera_distance_requested": 0.3040802478790283,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "af7e58d8874a63c75001b52f646f5b00b2161adefe47b1af622d2d170ffbd7a8",
+      "sha256": "a77ae7daa79367399bf375f1e37b78e01177db895e8d656f567932c99969b379",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-19",
-  "slug": "melopsittacus-undulatus",
-  "inspected_by_generator": false
+  ]
 }
