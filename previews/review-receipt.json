@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1424192,
-    "path": "\\\\?\\C:\\github\\eco-intent\\melopsittacus-undulatus\\dist\\melopsittacus-undulatus-pbr.10d",
+    "path": "melopsittacus-undulatus/dist/melopsittacus-undulatus-pbr.10d",
     "sha256": "b84dd1dcd1254e1b215107992430ef727d87bbdbfc5eb45dc8b275dd8dca3e49"
   },
   "textures": {
     "asset_key": "outputs/melopsittacus-undulatus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\melopsittacus-undulatus\\dist\\melopsittacus-undulatus.hmc",
+    "hmc_path": "melopsittacus-undulatus/dist/melopsittacus-undulatus.hmc",
     "hmc_sha256": "ecb3b586e0712ae2b03992fa67a4f174b4ed1b289c066c016f8cfa11d325f57c",
     "requested": 2,
     "resident": 2
